@@ -1,0 +1,6 @@
+notion-client
+requests
+streamlit
+plotly
+pandas
+python-dotenv
